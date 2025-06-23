@@ -23,7 +23,7 @@ Before installing AntiCheatX, ensure your server meets these requirements:
 
 ### Step 1: Download AntiCheatX
 
-1. Go to the [Releases page](../../releases)
+1. Go to the [Releases page](https://github.com/teaminfinitydev/AntiCheatX/releases)
 2. Download the latest `AntiCheatX-x.x.x.jar` file
 3. Verify the file is not corrupted (check file size)
 
@@ -282,8 +282,8 @@ Installation problems? Try these resources:
 
 1. **[Troubleshooting Guide](Troubleshooting)** - Common solutions
 2. **[FAQ](FAQ)** - Frequently asked questions
-3. **[GitHub Issues](../../issues)** - Report bugs
-4. **[GitHub Discussions](../../discussions)** - Community support
+3. **[GitHub Issues](https://github.com/teaminfinitydev/AntiCheatX/issues)** - Report bugs
+4. **[GitHub Discussions](https://github.com/teaminfinitydev/AntiCheatX/discussions)** - Community support
 
 ---
 
